@@ -1,0 +1,1 @@
+document.querySelector('.f').addEventListener('submit',function(event){event.preventDefault();location.href='https://wa.me/2349161093894?text='+encodeURIComponent('Hello Galleys, I am '+n.value+'. I want to book '+w.value+' for '+g.value+' people on '+t.value+'.')});
